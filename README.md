@@ -1,4 +1,4 @@
-# MyDesktop — 极域远程控制解除工具 / Mythware Remote Control Unlocker
+# MythwareKiller — 极域远程控制解除工具 / MythwareKiller Remote Control Unlocker
 
 > 上课还是以听课为主，摸鱼虽好，切记不要贪杯哦！
 > *Class comes first. Slacking off is fine, but don't overdo it!*
@@ -10,10 +10,10 @@
 ##  简介 / Introduction
 
 **[中文]**
-MyDesktop 是一款 Windows 下的极域（Mythware）电子教室网络限制解除小工具。通过停止并删除其网络过滤服务、清除辅助进程、重置 DNS，让被限制的电脑重新连上互联网，并在不影响听课的前提下提供可选的极域主程序强杀功能。程序为单文件 C++ 控制台工具，运行时有完整的中文向导和结果自检。
+MythwareKiller 是一款 Windows 下的极域（Mythware）电子教室网络限制解除小工具。通过停止并删除其网络过滤服务、清除辅助进程、重置 DNS，让被限制的电脑重新连上互联网，并在不影响听课的前提下提供可选的极域主程序强杀功能。程序为单文件 C++ 控制台工具，运行时有完整的中文向导和结果自检。
 
 **[English]**
-MyDesktop is a lightweight Windows console utility designed to remove network restrictions imposed by Mythware electronic classroom software. It restores internet access by stopping and deleting the network filter service, terminating helper processes, and resetting DNS to public servers. It also offers an optional feature to force-kill the main Mythware process without affecting class projection. This is a single-file C++ console tool with a complete Chinese wizard and self-check mechanism.
+MythwareKiller is a lightweight Windows console utility designed to remove network restrictions imposed by Mythware electronic classroom software. It restores internet access by stopping and deleting the network filter service, terminating helper processes, and resetting DNS to public servers. It also offers an optional feature to force-kill the main Mythware process without affecting class projection. This is a single-file C++ console tool with a complete Chinese wizard and self-check mechanism.
 
 ---
 
